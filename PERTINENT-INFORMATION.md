@@ -1,4 +1,4 @@
-## Pertinent Information.
+
 |USN    |Name|Machine|Information| Links|
 |-------|----|------|-----------|------|
 |1330|Gautam SN|Paper punching|The eccentric cam mechanism is commonly used in spiral binding shops for paper punching. An electric motor is required to operate the punching head, and the selection of the motor is important due to power rating and consumption. The motor rotates through a reduction gear box, which modifies the speed and drives the eccentric cam mechanism on the gear box shaft. This mechanism operates the pull rod, which then moves the punching head in an oscillating, reciprocating motion to punch the papers. The automatic punching machine reduces human effort and fatigue, and can punch a large number of paper sets quickly, making it ideal for spiral binding shops.|https://youtu.be/XrFcj-R22zo|
