@@ -16,7 +16,8 @@
 # 1.2 FUNCTION TREE
 ![function tree final](https://user-images.githubusercontent.com/130533236/234941376-77f6d146-2413-4465-aeeb-b8cc842b7fcd.png)
 # 1.3 MORPHOLOGICAL CHART
-<img width="736" alt="MORPHOLOGICL CHART" src="https://user-images.githubusercontent.com/130533236/234942926-468299aa-da67-463d-9fa2-74fe282ef2e2.png">
+<img width="657" alt="morphological chart" src="https://user-images.githubusercontent.com/130533236/235051537-466fb905-4f60-45a7-89f2-8af8b7a89d52.png">
+
 
 # 1.4 GENERATED CONCEPTS
 ## DESIGN 1:
