@@ -19,7 +19,7 @@ Office Assistant Bot. The bot should punch and cut the paper.
 |14|What should be the weight of the machine?|The weight of the machine should be less than 5kg.|Constraint|
 |15|What should be the speed of machine?|The speed of machine should be efficient .|Objective|
 |16|When do you want indication?|The machine should indicate after the work completion .|Function|
-|17|Storage of paper?|The machine store the paper after cutting and punching.|
+|17|Storage of paper?|The machine store the paper after cutting and punching.|Function|
 ## 3.2 BASIC SURVEY AND REQUIREMENTS
 |SL.NO|Observation From Surveys|Requirements|
 |-----|------------------------|-------------|
@@ -31,6 +31,7 @@ Office Assistant Bot. The bot should punch and cut the paper.
 |6|Nature of Machine|Machine should be user friendly and semi automatic.|
 ## 3.3 IDENTIFYING CLIENT'S OBJECTIVES
 |SL.NO|Objectives|
+|-----|----------|
 |1|The machine should be user friendly.|
 |2|The machine should be portable.|
 |3|The machine should automatic.|
