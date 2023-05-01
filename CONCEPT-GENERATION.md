@@ -14,10 +14,10 @@
 |11||Indication after work is complete|
 |12||Emergency stop button
 # 1.2 FUNCTION TREE
-![function tree final](https://user-images.githubusercontent.com/130533236/234941376-77f6d146-2413-4465-aeeb-b8cc842b7fcd.png)
-# 1.3 MORPHOLOGICAL CHART
-<img width="657" alt="morphological chart" src="https://user-images.githubusercontent.com/130533236/235051537-466fb905-4f60-45a7-89f2-8af8b7a89d52.png">
+![image](https://user-images.githubusercontent.com/130533236/235444508-7644348e-bf9a-411a-82c6-2013b750459c.png)
 
+# 1.3 MORPHOLOGICAL CHART
+![image](https://user-images.githubusercontent.com/130533236/235444244-76e35d0f-c4c0-40c4-bcfd-e2079b99705c.png)
 
 # 1.4 GENERATED CONCEPTS
 ## DESIGN 1:
