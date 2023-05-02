@@ -20,7 +20,8 @@
 ![image](https://user-images.githubusercontent.com/130533236/235444244-76e35d0f-c4c0-40c4-bcfd-e2079b99705c.png)
 
 # 1.4 GENERATED CONCEPTS
-## DESIGN 1:![](blob:https://web.whatsapp.com/a793a6c6-2cc2-4068-9a37-48b27ede2bca)
+## DESIGN 1:
+blob:https://web.whatsapp.com/a793a6c6-2cc2-4068-9a37-48b27ede2bca
 ## DESIGN 2:
 ## DESIGN 3:
 ![WhatsApp Image 2023-05-02 at 19 28 15](https://user-images.githubusercontent.com/130533236/235692938-783d1da5-0f61-42c3-ab8e-2c580388e9ff.jpg)
