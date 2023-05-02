@@ -28,4 +28,7 @@
 ![WhatsApp Image 2023-05-02 at 19 28 15](https://user-images.githubusercontent.com/130533236/235692938-783d1da5-0f61-42c3-ab8e-2c580388e9ff.jpg)
 
 ## DESIGN 4:
+![WhatsApp Image 2023-05-02 at 19 32 38](https://user-images.githubusercontent.com/130533207/235701926-d1ade6b5-bb0c-4ebc-8a1c-b763fe0aa584.jpg)
+![WhatsApp Image 2023-05-02 at 19 30 20](https://user-images.githubusercontent.com/130533207/235702031-49b21ef7-d4a2-4f1c-bbd4-0c905cb158c9.jpg)
+
 
