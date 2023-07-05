@@ -1,6 +1,5 @@
-|CONSUMABLES|Specification as per BOM|QTY|TOTAL|Unit Emboided Energy|Total Emboided Energy|
-|-----------|------------------------|---|-----|--------------------|---------------------|
-            |Length(m)|Width(m)|Thickness(m)|Volume(m^3)|Weight(kg)| |Volume(m^3)|Weight(kg)|MJ/m^3|MJ/kg|MJ|
+
+|CONSUMABLES|Length(m)|Width(m)|Thickness(m)|Volume(m^3)|Weight(kg)|Qty|Volume(m^3)|Weight(kg)|Unit Emboided EnergyMJ/m^3|Unit Emboided EnergyMJ/kg|Total Emboided EnergyMJ|
 |-----------|---------|--------|------------|-----------|----------|-|-----------|----------|------|-----|--|
 |Foam BOard|0.610|0.610|0.008|0.0029|0.1841|1|0.0029|0.1841|62|11.4142|
 |Nylon Rod|0.250|-|0.001|0.000006545|0.007461|3||0.022383|148|-|33.126|
